@@ -1,0 +1,24 @@
+# Kredensial dan data pribadi: jangan pernah di-commit
+credentials*.json
+client_secret*.json
+token*.json
+tokens/
+active_account
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.log.*
+*.eml
+*.pem
+*.key
+.env
+.env.*
+logs/*
+!logs/.gitkeep
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
